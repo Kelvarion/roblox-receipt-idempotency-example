@@ -1,0 +1,11 @@
+{
+  "name": "ReceiptIdempotencyExample",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "Receipts": {
+        "$path": "src"
+      }
+    }
+  }
+}
